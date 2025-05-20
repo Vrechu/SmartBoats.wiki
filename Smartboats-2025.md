@@ -62,7 +62,7 @@ I then increased and and reduced a single variable for my tests to compare the r
 - Moving speed: 2, sight: 60
 - Moving speed: 8, sight: 15
 
-I ran each version of the simulation **5 times** and logged the winner data of each generation, which I then processed in excel to show the average progression for each variable in graphs.
+I ran each version of the simulation **5 times** and logged the winner data of each generation, which I then processed in excel to show the **average progression** for each variable in graphs.
 
 
 ### Test results
