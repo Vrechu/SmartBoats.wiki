@@ -52,12 +52,12 @@ I then increased and and reduced a single variable for my tests to compare the r
 - 25 generations
 - 75 generations
 
-**test 2:**
-- mutation factor 2.0
-- mutation factor 5.0
+**Test 2:**
+- Mutation factor 2.0
+- Mutation factor 5.0
 
-**test 3:**
-- moving speed 2, sight 60
-- moving speed 8, sight 15
+**Test 3:**
+- Moving speed 2, sight 60
+- Moving speed 8, sight 15
 
 I ran each version of the simulation **5 times** and logged the winner data of each generation, which I then processed in excel to show the average progression for each variable in graphs.
