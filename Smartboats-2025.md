@@ -21,30 +21,30 @@ The mutatable variables:
 ### Test parameters
 For my tests I first ran the simulation with the following "default" settings:
 - **Manager**:
-- Mutation factor 	3.5
-- Mutation chance 	35
-- Pirate parent size 	2
-- Timer			15
-- Kill points 		3
-- Box points 		1
+- Mutation factor: 	3.5
+- Mutation chance: 	35
+- Pirate parent size: 	2
+- Timer:		15
+- Kill points: 		3
+- Box points: 		1
 - Generations: 		50
 
 **Boats**: 			
 - Steps:  		10
-- Ray radius 		16
-- Sight 		30
-- Random direction 	-1, 1
-- Moving speed 		4
-- Projectile speed 	10
-- Fire rate 		15
+- Ray radius: 		16
+- Sight: 		30
+- Random direction: 	-1, 1
+- Moving speed:		4
+- Projectile speed: 	10
+- Fire rate: 		15
 
 **Weights**:
-- Enemy weight		0
-- Enemy distance	0
-- Bullet weight		0
-- Bullet distance	0
-- Box weight		0
-- Box distance		0
+- Enemy weight:		0
+- Enemy distance:	0
+- Bullet weight:	0
+- Bullet distance:	0
+- Box weight:		0
+- Box distance:		0
 
 I then increased and and reduced a single variable for my tests to compare the results to the defaults.
 
@@ -55,12 +55,12 @@ I then increased and and reduced a single variable for my tests to compare the r
 - 75 generations
 
 **Test 2:**
-- Mutation factor 2.0
-- Mutation factor 5.0
+- Mutation factor: 2.0
+- Mutation factor: 5.0
 
 **Test 3:**
-- Moving speed 2, sight 60
-- Moving speed 8, sight 15
+- Moving speed: 2, sight: 60
+- Moving speed: 8, sight: 15
 
 I ran each version of the simulation **5 times** and logged the winner data of each generation, which I then processed in excel to show the average progression for each variable in graphs.
 
