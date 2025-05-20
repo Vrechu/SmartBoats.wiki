@@ -16,3 +16,31 @@ The mutatable variables:
 - **Object distance factors**; how much the distance of anobject matters for it to be chosen as a target.
 - **Projectile speed**; how fast bullets move.
 - **Fire rate**; how many projectiles are shot per minute.
+
+## Tests
+For my tests I first ran the simulation with the following "default" settings:
+- **Manager**:
+- Mutation factor 	3.5
+- Mutation chance 	35
+- Pirate parent size 	2
+- Timer			15
+- Kill points 		3
+- Box points 		1
+- Generations: 		50
+
+**Boats**: 			
+- Steps:  		10
+- Ray radius 		16
+- Sight 		30
+- Random direction 	-1, 1
+- Moving speed 		4
+- Projectile speed 	10
+- Fire rate 		15
+
+**Weights**:
+- Enemy weight		0
+- Enemy distance	0
+- Bullet weight		0
+- Bullet distance	0
+- Box weight		0
+- Box distance		0
