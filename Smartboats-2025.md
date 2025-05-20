@@ -7,4 +7,12 @@ In my edited version I removed the boats from the project and focused on the pir
 
 ![image](https://github.com/user-attachments/assets/393b4e03-091b-4fb3-8493-c513d28ab97b)
 
-
+The mutatable variables:
+- **Steps**; the amount of sightlines that could detect objects.
+- **Rayradius**; the width of the cone in which the sighltines fan out.
+- **Sight**; the distance of the sightlines.
+- **Moving speed**; the speed at which the ships move towards their chosen target.
+- **Object weights**(enemy, box, projectile); how likely a ship is to move towards a certain object compared to other objects. A higher weight means the ship is more likely to chose one target over another.
+- **Object distance factors**; how much the distance of anobject matters for it to be chosen as a target.
+- **Projectile speed**; how fast bullets move.
+- **Fire rate**; how many projectiles are shot per minute.
