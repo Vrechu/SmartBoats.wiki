@@ -17,7 +17,7 @@ The mutatable variables:
 - **Projectile speed**; how fast bullets move.
 - **Fire rate**; how many projectiles are shot per minute.
 
-## Tests
+### Tests
 For my tests I first ran the simulation with the following "default" settings:
 - **Manager**:
 - Mutation factor 	3.5
