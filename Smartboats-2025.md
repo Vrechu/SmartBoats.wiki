@@ -48,6 +48,7 @@ For my tests I first ran the simulation with the following "default" settings:
 I then increased and and reduced a single variable for my tests to compare the results to the defaults.
 
 **Changes per test:**
+
 **Test 1:**
 - 25 generations
 - 75 generations
