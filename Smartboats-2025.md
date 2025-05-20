@@ -44,3 +44,20 @@ For my tests I first ran the simulation with the following "default" settings:
 - Bullet distance	0
 - Box weight		0
 - Box distance		0
+
+I then increased and and reduced a single variable for my tests to compare the results to the defaults.
+
+**Changes per test:**
+**Test 1:**
+- 25 generations
+- 75 generations
+
+**test 2:**
+- mutation factor 2.0
+- mutation factor 5.0
+
+**test 3:**
+- moving speed 2, sight 60
+- moving speed 8, sight 15
+
+I ran each version of the simulation **5 times** and logged the winner data of each generation, which I then processed in excel to show the average progression for each variable in graphs.
