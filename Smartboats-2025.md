@@ -53,14 +53,17 @@ I then increased and and reduced a single variable for my tests to compare the r
 **Test 1:**
 - 25 generations
 - 75 generations
+I wanted to see which stats would just continue to grow or shrink over lots of generations.
 
 **Test 2:**
 - Mutation factor: 2.0
 - Mutation factor: 5.0
+I also wanted to test whether different mutation factors would create different dominant stats for the ships.
 
 **Test 3:**
 - Moving speed: 2, sight: 60
 - Moving speed: 8, sight: 15
+Finally I wanted to see if the starting stats would impact which stats would grow dominant over later generations, or if they would always favor a the same stratagies.
 
 I ran each version of the simulation **5 times** and logged the winner data of each generation, which I then processed in excel to show the **average progression** for each variable in graphs.
 
