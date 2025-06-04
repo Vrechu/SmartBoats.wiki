@@ -101,6 +101,14 @@ If you compare these graphs with all other runs, you do see that they do evolve 
 
 ### Variable test 2: Mutation factor
 
-The second stat I tested was the mutation factor. This variable determines how much stats are increased whenever they mutate. The default mutation factor was 3,5. For this test I again did two sets of 5 runs: one set with mutation factor 2, and one set with mutation factor 5. 
- 
+The second stat I tested was the mutation factor. This variable determines how much stats are increased whenever they mutate. The default mutation factor was 3,5. For this test I again did two sets of 5 runs: one set with mutation factor 2, and one set with mutation factor 5. For this test I expected to see whether the differences in mutation factors would change the boats' strategies or if a boat with a higher mutation factor would end up with the same stats, just faster. The latter proved to be true for almost all stats. All graphs move in the same directions for each of the stats, though at noticably different scales. Example: 
+![image](https://github.com/user-attachments/assets/557cd823-9926-49d4-b991-4832a1b2b003)
+
+There are two stats that differ slightly in that they seem to follow roughly the same line and scale for each mutation factor: 
+The fire rate:
+![image](https://github.com/user-attachments/assets/21bdb77f-2a59-4cd2-8f69-f7498bb620e7)
+And the enemy distance factor:
+![image](https://github.com/user-attachments/assets/919475e3-9d85-4d70-8f7d-46ee20321253)
+
+ I also wanted to test whether a higher mutation factor would make the boat's strategy "unstable" to the point where a definitive stratagy would never be reached and all stats just keep swapping around. 
 
