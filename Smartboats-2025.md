@@ -81,4 +81,21 @@ You can see here that the sight at 75 generations increases at the same rate as 
 
 I also expected to see certain stats stop increasing or decreasing after the "sweet spot" for that stat has been reached. You can see his happen for the fire rate stat: 
 ![image](https://github.com/user-attachments/assets/d5eacd0b-810f-4ed0-80e9-aea0dfcd2c99)
+You can see here that after roughly 25 generations the curve flats out for the fire rate stat.
+
+Though there are two notable exceptions: 
+The bullet weight:
+![image](https://github.com/user-attachments/assets/89e157cf-e013-4f3f-b50b-388b0dd69211)
+You can see in this graph that 75 generations version follows a very different trend from the other two. 
+
+And the enemy distance factor.
+![image](https://github.com/user-attachments/assets/8fee5676-68df-4602-be14-d98790e7f010)
+Here you see a similar situation with the 25 generation graph. 
+
+This might mean these were just picked differently by chance and did not evolve optimally by "bad luck", but that is unlikely due to the multiple sample runs. What is more like is that these stats do not impact the win rate of a boat enough to make a difference and therefore do not evolve as "purposefully" as other stats. 
+
+If you compare these graphs with all other runs, you do see that they do evolve somewhat similarly, though at different scales.
+![image](https://github.com/user-attachments/assets/8df9d35c-3b9f-497e-b3a5-4aa8b90f7a96)
+![image](https://github.com/user-attachments/assets/091da952-1dee-4075-ba4c-2994ec5b7326)
+ 
 
