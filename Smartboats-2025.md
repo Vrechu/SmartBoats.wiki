@@ -73,7 +73,7 @@ I ran each version of the simulation **5 times** and logged the winner data of e
 
 ## Test results
 
-### Variable 1: Generation count
+### Variable test 1: Generation count
 
 The first variable I changed was the amount of generations I would let the simulation run for. The default amount of generations i set for the other tests was 50. For this test did two sets of 5 runs with 25 and 75 generations. My expectation for this was that runs with higher generation counts would have similar results as those with lower generation counts, but with a continued trend. This proved to be true for most stats, for example: 
 ![image](https://github.com/user-attachments/assets/0e292639-fdcc-434a-8ef3-5e5cd646b5d6)
@@ -99,6 +99,8 @@ If you compare these graphs with all other runs, you do see that they do evolve 
 ![image](https://github.com/user-attachments/assets/8df9d35c-3b9f-497e-b3a5-4aa8b90f7a96)
 
 
+### Variable test 2: Mutation factor
 
+The second stat I tested was the mutation factor. This variable determines how much stats are increased whenever they mutate. The default mutation factor was 3,5. For this test I again did two sets of 5 runs: one set with mutation factor 2, and one set with mutation factor 5. 
  
 
