@@ -63,8 +63,8 @@ I wanted to see which stats would just continue to grow or shrink over lots of g
 I also wanted to test whether different mutation factors would create different dominant stats for the ships.
 
 **Test 3:**
-- Moving speed: 2, sight: 60
-- Moving speed: 8, sight: 15
+- Moving speed: 2
+- Moving speed: 8
 
 Finally I wanted to see if the starting stats would impact which stats would grow dominant over later generations, or if they would always favor a the same stratagies.
 
@@ -124,6 +124,19 @@ Though it seems that the optimal ray radius is already the same as the starting 
 
 ### Variable test 3: Movement speed
 
+The third and final stat I tested was the starting movement speed. If the movement speed goes up the sight goes down. The default movement speed is 4. The test sets had a speed of 2 and 8. This stat mutates through generations and I wanted to test whether a different starting point would result in a different strategy in later generations for the boats, and whether the other stats are heavily influenced by this stat. 
+The obvious first graph to look at is the speed per generation: 
+![image](https://github.com/user-attachments/assets/57b59806-60d3-4664-b2a2-ecf35a3100fc)
+
+Here you can see that the movement speed for each set grew at a similar rate, just offset by their starting values. 
+
+The most interesting stat is the bullet weight: 
+![image](https://github.com/user-attachments/assets/28efb3c9-21c3-4539-a247-b00607d6b674)
+
+You can see that for boats with a low starting speed, the bullet weight does not matter much. This might be because their low speed at the start does not allow them to dodge bullets whether they choose to do so or not. And because of that high bullet weights do not survive more than others. Though the 2 starting speed graph does reach a movement speed of 8 by the 50th generation. I wonder if the bullet weight might start growing if the simulation woes on for more generations and the movement speed reaches a point where dodging bullets become viable. However the movement speed would have to be fast enough to overcome the increased projectile speed too: 
+![image](https://github.com/user-attachments/assets/b46f6025-277e-42ee-b938-de4b353cde42)
+
+Here you can see that the projectile speed of 2 starting speed seems to plateau a bit around 15 m/s after generation 35.
 
 
-
+These were the most interesting pieces of data from my smart boats simulation runs. In the [All graphs](https://github.com/Vrechu/SmartBoats/wiki/All-graphs) page, yoou can find the other combined graphs of all runs. You can also find the spreadsheet with more all data tables and more interactive graphs in the data folder of this project. 
