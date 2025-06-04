@@ -1,4 +1,4 @@
-Here You find all combined graphs for each stat of the collectad data. You can also find all data tables and more interactive graphs in the **DataSets** folder in this progect.
+Here You find all combined graphs for each stat of the collectad data. You can also find all data tables and more interactive graphs in the **DataSets** folder in this project.
 
 
 ### Total points
