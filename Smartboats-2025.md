@@ -72,3 +72,7 @@ I ran each version of the simulation **5 times** and logged the winner data of e
 
 
 ### Test results
+
+## Variable 1: Generation count
+
+The first variable I changed was the amount of generations I would let the simulation run for. The default amount of generations i set for the other tests was 50. For this test did two sets of 5 runs with 25 and 75 generations.  
