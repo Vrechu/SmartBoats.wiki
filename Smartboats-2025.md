@@ -73,7 +73,7 @@ I ran each version of the simulation **5 times** and logged the winner data of e
 
 ## Test results
 
-View all results 
+View all results [here](https://github.com/Vrechu/SmartBoats/wiki/All-graphs).
 
 ### Variable test 1: Generation count
 
