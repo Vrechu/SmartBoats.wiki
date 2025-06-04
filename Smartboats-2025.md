@@ -79,19 +79,23 @@ View all results [here](https://github.com/Vrechu/SmartBoats/wiki/All-graphs).
 
 The first variable I changed was the amount of generations I would let the simulation run for. The default amount of generations i set for the other tests was 50. For this test did two sets of 5 runs with 25 and 75 generations. My expectation for this was that runs with higher generation counts would have similar results as those with lower generation counts, but with a continued trend. This proved to be true for most stats, for example: 
 ![image](https://github.com/user-attachments/assets/0e292639-fdcc-434a-8ef3-5e5cd646b5d6)
+
 You can see here that the sight at 75 generations increases at the same rate as with fewer generations. 
 
 I also expected to see certain stats stop increasing or decreasing after the "sweet spot" for that stat has been reached. You can see his happen for the fire rate stat: 
 ![image](https://github.com/user-attachments/assets/d5eacd0b-810f-4ed0-80e9-aea0dfcd2c99)
+
 You can see here that after roughly 25 generations the curve flats out for the fire rate stat.
 
 Though there are two notable exceptions: 
 The bullet weight:
 ![image](https://github.com/user-attachments/assets/89e157cf-e013-4f3f-b50b-388b0dd69211)
+
 You can see in this graph that 75 generations version follows a very different trend from the other two. 
 
 And the enemy distance factor.
 ![image](https://github.com/user-attachments/assets/8fee5676-68df-4602-be14-d98790e7f010)
+
 Here you see a similar situation with the 25 generation graph. 
 
 This might mean these were just picked differently by chance and did not evolve optimally by "bad luck", but that is unlikely due to the multiple sample runs. What is more like is that these stats do not impact the win rate of a boat enough to make a difference and therefore do not evolve as "purposefully" as other stats. 
@@ -109,12 +113,16 @@ The second stat I tested was the mutation factor. This variable determines how m
 There are two stats that differ slightly in that they seem to follow roughly the same line and scale for each mutation factor: 
 The fire rate:
 ![image](https://github.com/user-attachments/assets/21bdb77f-2a59-4cd2-8f69-f7498bb620e7)
+
 And the enemy distance factor:
 ![image](https://github.com/user-attachments/assets/d38a3f7e-2d3c-4900-a395-a872f9c1ba74)
 
  I also wanted to test whether a higher mutation factor would make the boat's strategy "unstable" to the point where a definitive stratagy would never be reached and all stats just keep swapping around. This seemed to be less common than I expected, though the 5 mutation factor graph does sometimes dip below or above the other graphs for certain stats like the ray radius: 
 ![image](https://github.com/user-attachments/assets/87e5974d-115e-4ec5-b331-0e28cbdad50d)
+
 Though it seems that the optimal ray radius is already the same as the starting radius, so all graphs stay around that number. It does show how the higher mutation factor increases the jumps around the optimal number.
+
+### Variable test 3: Movement speed
 
 
 
