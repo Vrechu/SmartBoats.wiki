@@ -1,4 +1,4 @@
-### Project Assignment
+## Project Assignment
 **This is a project assignment for the 2025 Advanced Tools class of CMGT Saxion.**
 
 For the assignment I edited the "SmartBoats" Unity Project by Yvens Serpa.
