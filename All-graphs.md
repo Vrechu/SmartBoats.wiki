@@ -1,3 +1,6 @@
+Here You find all combined graphs for each stat of the collectad data. You can also find all data tables and more interactive graphs in the **DataSets** folder in this progect.
+
+
 ### Total points
 ![image](https://github.com/user-attachments/assets/fa107e2e-ec0f-453c-95e6-0ed7138f7a02)
 
