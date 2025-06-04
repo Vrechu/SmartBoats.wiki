@@ -77,6 +77,8 @@ I ran each version of the simulation **5 times** and logged the winner data of e
 
 The first variable I changed was the amount of generations I would let the simulation run for. The default amount of generations i set for the other tests was 50. For this test did two sets of 5 runs with 25 and 75 generations. My expectation for this was that runs with higher generation counts would have similar results as those with lower generation counts, but with a continued trend. This proved to be true for most stats, for example: 
 ![image](https://github.com/user-attachments/assets/0e292639-fdcc-434a-8ef3-5e5cd646b5d6)
-You can see here that the sight at 75 generations increases at the same rate as with fewer generations. I also expected to see certain stats stop increasing or decreasing after the "sweet spot" for that stat has been reached. You can see his happen for the fire rate stat: 
+You can see here that the sight at 75 generations increases at the same rate as with fewer generations. 
+
+I also expected to see certain stats stop increasing or decreasing after the "sweet spot" for that stat has been reached. You can see his happen for the fire rate stat: 
 ![image](https://github.com/user-attachments/assets/d5eacd0b-810f-4ed0-80e9-aea0dfcd2c99)
 
