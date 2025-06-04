@@ -108,7 +108,12 @@ There are two stats that differ slightly in that they seem to follow roughly the
 The fire rate:
 ![image](https://github.com/user-attachments/assets/21bdb77f-2a59-4cd2-8f69-f7498bb620e7)
 And the enemy distance factor:
-![image](https://github.com/user-attachments/assets/919475e3-9d85-4d70-8f7d-46ee20321253)
+![image](https://github.com/user-attachments/assets/d38a3f7e-2d3c-4900-a395-a872f9c1ba74)
 
- I also wanted to test whether a higher mutation factor would make the boat's strategy "unstable" to the point where a definitive stratagy would never be reached and all stats just keep swapping around. 
+ I also wanted to test whether a higher mutation factor would make the boat's strategy "unstable" to the point where a definitive stratagy would never be reached and all stats just keep swapping around. This seemed to be less common than I expected, though the 5 mutation factor graph does sometimes dip below or above the other graphs for certain stats like the ray radius: 
+![image](https://github.com/user-attachments/assets/87e5974d-115e-4ec5-b331-0e28cbdad50d)
+Though it seems that the optimal ray radius is already the same as the starting radius, so all graphs stay around that number. It does show how the higher mutation factor increases the jumps around the optimal number.
+
+
+
 
