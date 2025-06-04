@@ -139,4 +139,4 @@ You can see that for boats with a low starting speed, the bullet weight does not
 Here you can see that the projectile speed of 2 starting speed seems to plateau a bit around 15 m/s after generation 35.
 
 
-These were the most interesting pieces of data from my smart boats simulation runs. In the [All graphs](https://github.com/Vrechu/SmartBoats/wiki/All-graphs) page, yoou can find the other combined graphs of all runs. You can also find the spreadsheet with more all data tables and more interactive graphs in the data folder of this project. 
+These were the most interesting pieces of data from my smart boats simulation runs. In the [All graphs](https://github.com/Vrechu/SmartBoats/wiki/All-graphs) page, yoou can find the other combined graphs of all runs. You can also find the spreadsheet with more all data tables and more interactive graphs in the **Datasets folder** of this project. 
