@@ -71,9 +71,9 @@ Finally I wanted to see if the starting stats would impact which stats would gro
 I ran each version of the simulation **5 times** and logged the winner data of each generation, which I then processed in excel to show the **average progression** for each variable in graphs.
 
 
-### Test results
+## Test results
 
-**Variable 1: Generation count**
+###Variable 1: Generation count
 
 The first variable I changed was the amount of generations I would let the simulation run for. The default amount of generations i set for the other tests was 50. For this test did two sets of 5 runs with 25 and 75 generations. My expectation for this was that runs with higher generation counts would have similar results as those with lower generation counts, but with a continued trend. This proved to be true for most stats, for example: 
 ![image](https://github.com/user-attachments/assets/0e292639-fdcc-434a-8ef3-5e5cd646b5d6)
@@ -95,7 +95,10 @@ Here you see a similar situation with the 25 generation graph.
 This might mean these were just picked differently by chance and did not evolve optimally by "bad luck", but that is unlikely due to the multiple sample runs. What is more like is that these stats do not impact the win rate of a boat enough to make a difference and therefore do not evolve as "purposefully" as other stats. 
 
 If you compare these graphs with all other runs, you do see that they do evolve somewhat similarly, though at different scales.
-![image](https://github.com/user-attachments/assets/8df9d35c-3b9f-497e-b3a5-4aa8b90f7a96)
 ![image](https://github.com/user-attachments/assets/091da952-1dee-4075-ba4c-2994ec5b7326)
+![image](https://github.com/user-attachments/assets/8df9d35c-3b9f-497e-b3a5-4aa8b90f7a96)
+
+
+
  
 
