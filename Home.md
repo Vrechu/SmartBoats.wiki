@@ -73,7 +73,7 @@ I ran each version of the simulation **5 times** and logged the winner data of e
 
 ## Test results
 
-View all results [here](https://github.com/Vrechu/SmartBoats/wiki/All-graphs).
+[View all results here.](https://github.com/Vrechu/SmartBoats/wiki/All-graphs)
 
 ### Variable test 1: Generation count
 
@@ -84,7 +84,7 @@ The first variable I changed was the amount of generations I would let the simul
 You can see here that the sight at 75 generations increases at the same rate as with fewer generations. 
 
 
-I also expected to see certain stats stop increasing or decreasing after the "sweet spot" for that stat has been reached. You can see his happen for the fire rate stat. You can see here that after roughly 25 generations the curve flats out for the fire rate stat.
+I also expected to see certain stats stop increasing or decreasing after the "sweet spot" for that stat has been reached. You can see his happen for the fire rate stat. You can see here that after roughly 25 generations the curve flats out for the fire rate stat:
 
 ![image](https://github.com/user-attachments/assets/d5eacd0b-810f-4ed0-80e9-aea0dfcd2c99)
 
@@ -152,11 +152,11 @@ The obvious first graph to look at is the speed per generation:
 Here you can see that the movement speed for each set grew at a similar rate, just offset by their starting values. 
 
 
-The most interesting stat is the bullet weight.
+The most interesting stat is the bullet weight:
 
 ![image](https://github.com/user-attachments/assets/28efb3c9-21c3-4539-a247-b00607d6b674)
 
-You can see that for boats with a low starting speed, the bullet weight does not matter much. This might be because their low speed at the start does not allow them to dodge bullets whether they choose to do so or not. And because of that high bullet weights do not survive more than others. Though the 2 starting speed graph does reach a movement speed of 8 by the 50th generation. I wonder if the bullet weight might start growing if the simulation goes on for more generations and the movement speed reaches a point where dodging bullets become viable. However the movement speed would have to be fast enough to overcome the increased projectile speed too.
+You can see that for boats with a low starting speed, the bullet weight does not matter much. This might be because their low speed at the start does not allow them to dodge bullets whether they choose to do so or not. And because of that high bullet weights do not survive more than others. Though the 2 starting speed graph does reach a movement speed of 8 by the 50th generation. I wonder if the bullet weight might start growing if the simulation goes on for more generations and the movement speed reaches a point where dodging bullets become viable. However the movement speed would have to be fast enough to overcome the increased projectile speed too:
 
 ![image](https://github.com/user-attachments/assets/b46f6025-277e-42ee-b938-de4b353cde42)
 
